@@ -1,7 +1,7 @@
 # Books
 
 ### 📌Paperback Edition:
-  - HOW TO TEST DATA STREAM APPLICATIONS: Kafka Testing Made Simple – Test With Confidence
+  - HOW TO TEST DATA STREAM APPLICATIONS: Kafka Testing Made Simple – Test With Confidence 
     - Available [in Gumroad](https://ncnayak.gumroad.com/l/autokafka)(PDF and Kindle Formats + Video Walkthrough)
     - Available [in Amazon UK](https://www.amazon.co.uk/dp/B0FL2SRB28)(direct link)
     - Available [in Amazon USA](https://www.amazon.com/dp/B0FL2SRB28)(direct link)

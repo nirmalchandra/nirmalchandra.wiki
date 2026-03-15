@@ -8,6 +8,8 @@
 
 # 📌 Automate
   - Quick & Easy Automation for Kafka and Data [Pipeline Testing](https://dzone.com/articles/a-quick-and-practical-example-of-kafka-testing) (200,000+ views)
-  - Simplify Performance Testing with Accuracy — [Headless JMeter Style](https://dzone.com/articles/how-we-do-performance-testing-easily-efficiently-a) (63,000+ views)
+  - Simpler Performance/Load(NFR) Testing — [Headless JMeter Style](https://dzone.com/articles/how-we-do-performance-testing-easily-efficiently-a) (63,000+ views)
+  - Going Beyond Postman - [Steply Headless Automation - JSON/YAML](https://medium.com/@ncnayak/go-beyond-postman-insomnia-why-steply-is-the-smarter-open-source-alternative-for-api-and-data-1b43c7b45e2f?sk=e99a4eff00090f25c3beac8c908fe8c3)
+
 
 
